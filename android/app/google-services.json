@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219890909215",
+    "project_id": "partyit-prod",
+    "storage_bucket": "partyit-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219890909215:android:240b1365f114bebc62952a",
+        "android_client_info": {
+          "package_name": "com.example.partyit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCLXLZbyjIMDjdaI0-xsSSgBu4kgD4HN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

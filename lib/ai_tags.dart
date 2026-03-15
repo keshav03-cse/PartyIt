@@ -1,0 +1,18 @@
+const List<String> kPartyTags = [
+  "Dance",
+  "DJ",
+  "Alcohol",
+  "Strict No Alcohol",
+  "House Party",
+  "Birthday",
+  "College",
+  "Tech",
+  "Bollywood",
+  "Traditional",
+  "Hip Hop",
+  "Food",
+  "Games",
+  "Rooftop",
+  "Pool",
+  "Couple Friendly",
+];
